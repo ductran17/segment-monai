@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(pip show:*)",
+      "Bash(.venv-localScriptspip.exe show torch)",
+      "Bash(venv-localScriptspip.exe show torch)"
+    ]
+  }
+}
